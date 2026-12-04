@@ -1,0 +1,366 @@
+
+/* =================================
+   PAGE PRINCIPALE
+================================= */
+
+.invitation-page {
+  min-height: 100vh;
+  width: 100%;
+  box-sizing: border-box;
+
+  padding: 60px 20px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-image:
+    linear-gradient(
+      rgba(255, 248, 237, 0.80),
+      rgba(255, 248, 237, 0.80)
+    ),
+    url("/images/fond_fleur.jpeg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* =================================
+   CARTE D'INVITATION
+================================= */
+
+.invitation-content {
+  width: 100%;
+  max-width: 650px;
+  box-sizing: border-box;
+
+  background: rgba(255, 252, 246, 0.96);
+
+  border: 2px solid #c6a064;
+
+  padding: 45px 35px;
+
+  text-align: center;
+  color: #705333;
+
+  box-shadow:
+    0 10px 40px rgba(89, 62, 28, 0.15);
+
+  position: relative;
+}
+
+/* =================================
+   DÉCORATION
+================================= */
+
+.invitation-heart {
+  color: #bd9554;
+  margin-bottom: 15px;
+}
+
+.invitation-subtitle {
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #a17b42;
+  line-height: 1.8;
+}
+
+/* =================================
+   TITRE
+================================= */
+
+.invitation-content h1 {
+  font-family: Georgia, serif;
+  font-size: 48px;
+  font-weight: normal;
+
+  margin: 20px 0;
+
+  color: #9d7136;
+}
+
+.invitation-content h1 span {
+  display: block;
+  font-style: italic;
+  font-size: 38px;
+  margin-top: 5px;
+}
+
+/* =================================
+   SÉPARATEUR DORÉ
+================================= */
+
+.gold-divider {
+  width: 100px;
+  height: 2px;
+
+  background: #c5a064;
+
+  margin: 25px auto;
+}
+
+/* =================================
+   DESCRIPTION
+================================= */
+
+.invitation-description {
+  font-size: 16px;
+  line-height: 1.9;
+  margin: 20px 0;
+}
+
+.invitation-quote {
+  font-family: Georgia, serif;
+  font-style: italic;
+
+  font-size: 15px;
+  color: #a07b49;
+
+  line-height: 1.8;
+
+  margin: 25px 0;
+}
+
+/* =================================
+   PHOTO DE LA MAISON
+================================= */
+
+.house-photo {
+  display: block;
+
+  width: 100%;
+  max-width: 360px;
+
+  aspect-ratio: 4 / 5;
+  height: auto;
+
+  object-fit: cover;
+  object-position: center;
+
+  box-sizing: border-box;
+
+  padding: 7px;
+
+  background: #fffdf9;
+
+  border: 1px solid #c5a064;
+
+  border-radius: 190px 190px 15px 15px;
+
+  box-shadow:
+    0 10px 30px rgba(139, 117, 83, 0.16);
+
+  margin: 30px auto 15px;
+}
+
+.photo-caption {
+  font-family: Georgia, serif;
+  font-style: italic;
+
+  color: #98713e;
+
+  font-size: 14px;
+
+  margin: 15px 0 30px;
+}
+
+/* =================================
+   SOUS-TITRE
+================================= */
+
+.invitation-content h2 {
+  font-family: Georgia, serif;
+
+  font-size: 23px;
+  font-weight: normal;
+
+  margin: 30px 0;
+
+  color: #98713e;
+}
+
+/* =================================
+   INFORMATIONS
+================================= */
+
+.event-details {
+  display: flex;
+  flex-direction: column;
+
+  gap: 22px;
+
+  margin: 35px 0;
+
+  text-align: left;
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+
+  gap: 18px;
+
+  padding: 15px;
+
+  border-bottom: 1px solid #e7d8bd;
+
+  color: #a17b42;
+}
+
+.detail-item svg {
+  flex-shrink: 0;
+}
+
+.detail-item div {
+  display: flex;
+  flex-direction: column;
+
+  gap: 6px;
+}
+
+.detail-item span {
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.detail-item strong {
+  font-size: 15px;
+  color: #705333;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+/* =================================
+   PIED DE PAGE
+================================= */
+
+.invitation-footer {
+  margin-top: 40px;
+  color: #b18a50;
+}
+
+.invitation-footer p {
+  margin: 15px 0;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+.invitation-footer h3 {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-weight: normal;
+
+  font-size: 24px;
+
+  margin: 20px 0;
+}
+
+.footer-signature {
+  display: block;
+
+  font-family: Georgia, serif;
+  font-style: italic;
+
+  font-size: 13px;
+
+  margin-top: 25px;
+  color: #a17b42;
+}
+
+/* =================================
+   RESPONSIVE TABLETTE ET MOBILE
+================================= */
+
+@media (max-width: 600px) {
+
+  .invitation-page {
+    padding: 25px 12px;
+
+    background-attachment: scroll;
+  }
+
+  .invitation-content {
+    padding: 35px 18px;
+  }
+
+  .invitation-content h1 {
+    font-size: 38px;
+  }
+
+  .invitation-content h1 span {
+    font-size: 30px;
+  }
+
+  .invitation-subtitle {
+    font-size: 10px;
+    letter-spacing: 2.5px;
+  }
+
+  .invitation-description {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .invitation-quote {
+    font-size: 13px;
+  }
+
+  .house-photo {
+    width: 82%;
+    max-width: 290px;
+
+    aspect-ratio: 4 / 5;
+
+    border-radius: 150px 150px 12px 12px;
+
+    margin: 20px auto 12px;
+  }
+
+  .invitation-content h2 {
+    font-size: 20px;
+  }
+
+  .detail-item {
+    gap: 13px;
+    padding: 12px 8px;
+  }
+
+  .detail-item strong {
+    font-size: 13px;
+  }
+
+  .invitation-footer h3 {
+    font-size: 21px;
+  }
+
+}
+
+/* =================================
+   PETITS SMARTPHONES
+================================= */
+
+@media (max-width: 360px) {
+
+  .invitation-content {
+    padding: 30px 13px;
+  }
+
+  .invitation-content h1 {
+    font-size: 33px;
+  }
+
+  .invitation-content h1 span {
+    font-size: 27px;
+  }
+
+  .house-photo {
+    width: 85%;
+  }
+
+  .detail-item strong {
+    font-size: 12px;
+  }
+
+}

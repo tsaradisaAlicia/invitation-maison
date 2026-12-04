@@ -1,0 +1,58 @@
+
+.music-button {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  z-index: 1000;
+
+  width: 52px;
+  height: 52px;
+
+  border-radius: 50%;
+  border: 2px solid #e8d4b1;
+
+  background: linear-gradient(
+    135deg,
+    #e5c99c,
+    #a77d4d
+  );
+
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  box-shadow: 0 4px 15px rgba(80, 55, 30, 0.25);
+
+  transition: transform 0.3s ease;
+}
+
+.music-button:hover {
+  transform: scale(1.1);
+}
+
+.music-button.playing svg {
+  animation: musicRotate 4s linear infinite;
+}
+
+@keyframes musicRotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 480px) {
+  .music-button {
+    width: 46px;
+    height: 46px;
+    bottom: 18px;
+    right: 18px;
+  }
+}
